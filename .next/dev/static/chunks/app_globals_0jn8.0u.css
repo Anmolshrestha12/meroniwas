@@ -1,0 +1,156 @@
+/* [project]/app/globals.css [app-client] (css) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #071a33;
+  background: #f8f9fc;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  background: #fff;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 0 40px;
+  display: flex;
+  box-shadow: 0 2px 12px #0000000f;
+}
+
+.navbar h2 {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.navbar a {
+  color: #071a33;
+  margin-left: 24px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navBtn {
+  background: #061f3a;
+  border-radius: 8px;
+  padding: 11px 24px;
+  color: #fff !important;
+}
+
+.authWrapper {
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 150px);
+  padding: 40px 16px;
+  display: flex;
+}
+
+.authCard {
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 470px;
+  padding: 44px;
+  box-shadow: 0 10px 30px #00000012;
+}
+
+.authCard h1 {
+  margin-bottom: 12px;
+  font-size: 28px;
+}
+
+.authCard p {
+  color: #5f6c7b;
+  margin-bottom: 28px;
+}
+
+form {
+  text-align: left;
+}
+
+label {
+  color: #202938;
+  margin: 16px 0 8px;
+  font-weight: 600;
+  display: block;
+}
+
+input {
+  border: 1px solid #cbd1d8;
+  border-radius: 8px;
+  outline: none;
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+}
+
+input:focus {
+  border-color: #061f3a;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: #061f3a;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 24px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #092c52;
+}
+
+.bottomText {
+  margin-top: 28px;
+}
+
+.bottomText a {
+  color: #00706b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  color: #63728a;
+  background: #f1f5f9;
+  padding: 30px 40px;
+}
+
+footer h3 {
+  color: #071a33;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .navbar h2 {
+    font-size: 22px;
+  }
+
+  .navbar a {
+    margin-left: 12px;
+    font-size: 14px;
+  }
+
+  .navBtn {
+    padding: 9px 16px;
+  }
+
+  .authCard {
+    padding: 30px 22px;
+  }
+}
+
+/*# sourceMappingURL=app_globals_0jn8.0u.css.map*/

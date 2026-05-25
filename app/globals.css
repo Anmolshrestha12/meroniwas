@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8f9fc;
+  color: #071a33;
+}
+
+.navbar {
+  height: 70px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.navbar h2 {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.navbar a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #071a33;
+  font-weight: 500;
+}
+
+.navBtn {
+  background: #061f3a;
+  color: white !important;
+  padding: 11px 24px;
+  border-radius: 8px;
+}
+
+.authWrapper {
+  min-height: calc(100vh - 150px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.authCard {
+  width: 100%;
+  max-width: 470px;
+  background: white;
+  padding: 44px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  text-align: center;
+}
+
+.authCard h1 {
+  margin-bottom: 12px;
+  font-size: 28px;
+}
+
+.authCard p {
+  color: #5f6c7b;
+  margin-bottom: 28px;
+}
+
+form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 16px 0 8px;
+  font-weight: 600;
+  color: #202938;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #cbd1d8;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #061f3a;
+}
+
+button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 16px;
+  background: #061f3a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #092c52;
+}
+
+.bottomText {
+  margin-top: 28px;
+}
+
+.bottomText a {
+  color: #00706b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  padding: 30px 40px;
+  background: #f1f5f9;
+  color: #63728a;
+}
+
+footer h3 {
+  color: #071a33;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .navbar h2 {
+    font-size: 22px;
+  }
+
+  .navbar a {
+    margin-left: 12px;
+    font-size: 14px;
+  }
+
+  .navBtn {
+    padding: 9px 16px;
+  }
+
+  .authCard {
+    padding: 30px 22px;
+  }
+}
